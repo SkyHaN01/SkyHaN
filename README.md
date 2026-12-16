@@ -9,5 +9,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/SkyHaN01/SkyHaN/builds/manifest.json`
 
-## Siteler (1)
-- Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
+## Siteler (0)
