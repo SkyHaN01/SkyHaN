@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-00a51216371781d3900eebcf7b845a1464bf9f96a4d07bf9048d1b51f535494c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/SkyHaN01/SkyHaN",
+        "fileSize": 132818,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "SkyHaN01"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "HdfilmcehennemiSky",
+        "description": "Hdfilmcehennemi-sky (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/SkyHaN01/SkyHaN/builds/HdfilmcehennemiSky.cs3",
+        "name": "HdfilmcehennemiSky"
+    }
+]
