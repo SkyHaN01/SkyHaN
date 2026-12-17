@@ -4,9 +4,9 @@
   "name": "Hdfilmcehennemi-sky",
   "mainUrl": "https://www.hdfilmcehennemi.nl",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live"],
   "iconUrl": "",
-  "version": 5,
+  "version": 8,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
