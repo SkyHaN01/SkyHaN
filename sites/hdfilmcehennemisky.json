@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
@@ -17,6 +17,9 @@
     "href": "@href",
     "poster": "img@src",
     "year": "[class*=year]@text~~((?:19|20)\\d{2})",
+    "base": null,
+    "itemUrl": null,
+    "jsonVar": null,
     "headers": {
       "X-Requested-With": "fetch"
     }
@@ -80,6 +83,7 @@
     "actors": null,
     "trailer": null,
     "background": null,
+    "url": null,
     "recommendations": null
   },
   "links": {
@@ -96,11 +100,22 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
-    "ajax": []
+    "capturedHosts": [
+      "srv9.cdnimages1307.cyou",
+      "srv9.cdnimages3423.cyou",
+      "srv9.cdnimages1339.cyou",
+      "hdfilmcehennemi.mobi"
+    ],
+    "ajax": [],
+    "prefer": ["hdfilmcehennemi.mobi"],
+    "only": false,
+    "headers": null,
+    "chain": null,
+    "chainPage": null
   },
   "nuvio": {
     "enabled": false
   },
-  "liveUrl": null
+  "liveUrl": null,
+  "m3u": null
 }
