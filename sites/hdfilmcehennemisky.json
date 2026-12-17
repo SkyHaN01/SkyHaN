@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 4,
+  "version": 5,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
@@ -104,10 +104,12 @@
       "srv9.cdnimages1307.cyou",
       "srv9.cdnimages3423.cyou",
       "srv9.cdnimages1339.cyou",
-      "hdfilmcehennemi.mobi"
+      "hdfilmcehennemi.mobi",
+      "s230.rapidrame.com",
+      "s461.cdnimages2303.shop"
     ],
     "ajax": [],
-    "prefer": ["hdfilmcehennemi.mobi"],
+    "prefer": ["s461.cdnimages2303.shop"],
     "only": false,
     "headers": null,
     "chain": null,
