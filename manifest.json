@@ -1,20 +1,20 @@
 {
   "name": "Cloudstream Eklentilerim",
-  "version": "2026.12.16",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.17",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "SkyHaN01",
   "scrapers": [
     {
-      "id": "hdfilmcehennemisky",
-      "name": "Hdfilmcehennemi-sky",
-      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.3",
       "author": "SkyHaN01",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/hdfilmcehennemisky.js",
+      "filename": "providers/hdfilmcehennemi.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
       "contentLanguage": [
