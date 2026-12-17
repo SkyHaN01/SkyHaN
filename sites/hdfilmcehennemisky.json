@@ -4,18 +4,18 @@
   "name": "Hdfilmcehennemi-sky",
   "mainUrl": "https://www.hdfilmcehennemi.nl",
   "lang": "tr",
-  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 8,
+  "version": 10,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
     "method": "GET",
     "body": null,
     "item": "a.search-result",
-    "title": "h4@text || .title@text || [class*=title]@text",
+    "title": "img@alt || h4@text || .title@text",
     "href": "@href",
-    "poster": "img@src",
+    "poster": "img@srcset~~^\\s*(\\S+) || img@src",
     "year": "[class*=year]@text~~((?:19|20)\\d{2})",
     "base": null,
     "itemUrl": null,
@@ -28,12 +28,12 @@
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/",
-      "item": "a.poster"
+      "item": "div.posters-4-col > a.poster"
     },
     {
       "name": "Keşfet",
       "url": "{mainUrl}/film-robotu-2/",
-      "item": null
+      "item": "a.poster"
     },
     {
       "name": "Filmler",
@@ -73,7 +73,7 @@
   ],
   "load": {
     "title": "h1@text || title@text",
-    "poster": null,
+    "poster": ".poster img@data-src || .poster img@src",
     "plot": "meta[name=description]@content",
     "year": "[class*=year]@text~~((?:19|20)\\d{2})",
     "tags": "[class*=genre] a@text",
@@ -84,11 +84,16 @@
     "trailer": null,
     "background": null,
     "url": null,
-    "recommendations": null
+    "recommendations": {
+      "item": "div.slider-slide",
+      "title": "[class*=title]@text || a@title || img@alt",
+      "href": "a@href",
+      "poster": "img@data-src || img@data-srcset~~^\\s*(\\S+) || img@srcset~~^\\s*(\\S+)"
+    }
   },
   "links": {
-    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
-    "alternatives": null,
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || [data-video]@data-video",
+    "alternatives": "div.slider-slide > a.poster.poster-slider@href",
     "videoRegex": [
       "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
       "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
@@ -109,7 +114,7 @@
       "s461.cdnimages2303.shop"
     ],
     "ajax": [],
-    "prefer": ["s461.cdnimages2303.shop"],
+    "prefer": [],
     "only": false,
     "headers": null,
     "chain": null,
