@@ -6,61 +6,89 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 9,
+  "version": 11,
   "headers": {},
   "search": {
-    "url": "{mainUrl}?s={query}",
+    "url": "{mainUrl}/search?q={query}",
     "method": "GET",
     "body": null,
-    "item": "div.result-item",
-    "title": "img@alt || .title@text || [class*=title]@text",
-    "href": "a@href",
-    "poster": "img@src",
+    "item": "a.search-result",
+    "title": "img@alt || h4@text || .title@text",
+    "href": "@href",
+    "poster": "img@srcset~~^\\s*(\\S+) || img@src",
     "year": "[class*=year]@text~~((?:19|20)\\d{2})",
     "base": null,
     "itemUrl": null,
     "jsonVar": null,
-    "headers": null
+    "headers": {
+      "X-Requested-With": "fetch"
+    }
   },
   "mainPage": [
     {
       "name": "Son Eklenenler",
       "url": "{mainUrl}/",
-      "item": "article.besli.episodes.item.se"
+      "item": "div.posters-4-col > a.poster"
+    },
+    {
+      "name": "Keşfet",
+      "url": "{mainUrl}/film-robotu-2/",
+      "item": "a.poster"
+    },
+    {
+      "name": "Filmler",
+      "url": "{mainUrl}/category/film-izle-2/",
+      "item": null
+    },
+    {
+      "name": "Diziler",
+      "url": "{mainUrl}/yabancidiziizle-17/",
+      "item": null
+    },
+    {
+      "name": "Action & Adventure Filmleri",
+      "url": "{mainUrl}/tur/action-adventure/",
+      "item": null
+    },
+    {
+      "name": "Aile Filmleri",
+      "url": "{mainUrl}/tur/aile-filmleri-izleyin-11/",
+      "item": null
+    },
+    {
+      "name": "Aksiyon Filmleri",
+      "url": "{mainUrl}/tur/aksiyon-filmleri-izleyin-9/",
+      "item": null
+    },
+    {
+      "name": "Animasyon Filmleri",
+      "url": "{mainUrl}/tur/animasyon-filmlerini-izleyin-5/",
+      "item": null
+    },
+    {
+      "name": "Belgesel Filmleri",
+      "url": "{mainUrl}/tur/belgesel-filmlerini-izle-2/",
+      "item": null
     }
   ],
   "load": {
-    "title": "h1@text || meta[property=og:title]@content || title@text",
-    "poster": "meta[property=og:image]@content || .poster img@src",
-    "plot": "meta[property=og:description]@content || meta[name=description]@content",
+    "title": "h1@text || title@text",
+    "poster": null,
+    "plot": "meta[name=description]@content",
     "year": "[class*=year]@text~~((?:19|20)\\d{2})",
-    "tags": "a[rel=tag]@text",
-    "episodes": {
-      "item": "li",
-      "href": "a@href",
-      "name": "a@text || @text",
-      "season": null,
-      "episode": null,
-      "seasonPages": null,
-      "poster": null,
-      "plot": null
-    },
+    "tags": "[class*=genre] a@text",
+    "episodes": null,
     "rating": null,
     "duration": null,
     "actors": null,
     "trailer": null,
     "background": null,
     "url": null,
-    "recommendations": {
-      "item": "#single_relacionados > article",
-      "title": "img@alt",
-      "href": "a@href",
-      "poster": "img@data-src"
-    }
+    "recommendations": null
   },
   "links": {
-    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src",
-    "alternatives": "div.image > a@href",
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || [data-video]@data-video",
+    "alternatives": null,
     "videoRegex": [
       "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
       "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
