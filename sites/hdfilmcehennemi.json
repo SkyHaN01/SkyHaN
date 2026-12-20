@@ -2,11 +2,11 @@
   "schema": 1,
   "id": "hdfilmcehennemi",
   "name": "Hdfilmcehennemi",
-  "mainUrl": "https://www.hdfilmcehennemi.land",
+  "mainUrl": "https://www.hdfilmcehennemi.is",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 8,
+  "version": 9,
   "headers": {},
   "search": {
     "url": "{mainUrl}?s={query}",
